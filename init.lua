@@ -78,6 +78,10 @@ vim.keymap.set("n", "<leader>tq", "<cmd>tabclose<cr>", { desc = "Close focused t
 require("config.lazy")
 vim.lsp.enable("lua_ls")
 require("conform").setup({
+	format_on_save = {
+		timeout_ms = 500,
+		lsp_format = "fallback",
+	},
 	formatters_by_ft = {
 		lua = { "stylua" },
 	},
