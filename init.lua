@@ -74,6 +74,9 @@ vim.keymap.set("n", "<leader>t,", "<cmd>tabprevious<cr>", { desc = "Focus previo
 vim.keymap.set("n", "<leader>t/", "<cmd>tabnew<cr>", { desc = "Create new tab" })
 vim.keymap.set("n", "<leader>tq", "<cmd>tabclose<cr>", { desc = "Close focused tab" })
 
+vim.keymap.set("n", "<leader>hp", "<cmd>Gitsigns preview_hunk<CR>", { desc = "Preview hunk (popup)" })
+vim.keymap.set("n", "<leader>hi", "<cmd>Gitsigns preview_hunk_inline<CR>", { desc = "Preview hunk (inline)" })
+
 -- PLUGINS
 require("config.lazy")
 vim.lsp.enable("lua_ls")
