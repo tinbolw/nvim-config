@@ -92,7 +92,8 @@ if vim.g.neovide then
 	vim.o.guifont = "Hack Nerd Font:h11.2"
 	vim.g.neovide_cursor_trail_size = 0.2
 	vim.keymap.set({ "n", "x" }, "<C-S-C>", '"+y', { desc = "Copy to system clipboard" })
-	vim.keymap.set({ "i", "t" }, "<C-S-V>", '<Esc>"+pi', { desc = "Paste from system clipboard" })
+	vim.keymap.set({ "i" }, "<C-S-V>", '<Esc>"+pi', { desc = "Paste from system clipboard" })
+	vim.keymap.set({ "t" }, "<C-S-V>", [[<C-\><C-n>"+pi]], { desc = "Paste from system clipboard" })
 end
 
 if vim.g.vscode then
