@@ -47,6 +47,7 @@ vim.diagnostic.config({
 -- BINDS
 vim.g.mapleader = " "
 vim.keymap.set("n", "<leader>p", "<cmd>Telescope find_files<cr>", { desc = "Telescope find_files" })
+vim.keymap.set("n", "<leader>fg", "<cmd>Telescope live_grep<cr>", { desc = "Telescope live_grep" })
 vim.keymap.set("n", "<leader>/", "<cmd>Telescope keymaps<cr>", { desc = "Telescope keymaps" })
 
 vim.keymap.set("n", "<leader>`", "<cmd>terminal<cr>i", { desc = "Launch terminal" })
