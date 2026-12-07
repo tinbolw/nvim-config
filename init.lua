@@ -52,7 +52,7 @@ if not vim.g.vscode then
 	vim.keymap.set("n", "<leader>/", "<cmd>Telescope keymaps<cr>", { desc = "Telescope keymaps" })
 
 	vim.keymap.set("n", "<leader>`", "<cmd>terminal<cr>i", { desc = "Launch terminal" })
-	vim.keymap.set("t", "<Esc>", [[<C-\><C-n>]], { noremap = true, desc = "Unfocus terminal" })
+	vim.keymap.set("t", "<leader><Esc>", [[<C-\><C-n>]], { noremap = true, desc = "Unfocus terminal" })
 
 	vim.keymap.set("n", "<Tab>", "<C-W>w", { noremap = true, desc = "Focus next split" })
 	vim.keymap.set("n", "<S-Tab>", "<C-W>W", { noremap = true, desc = "Focus previous split" })
