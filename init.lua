@@ -51,7 +51,14 @@ if not vim.g.vscode then
 	vim.keymap.set("n", "<leader>fg", "<cmd>Telescope live_grep<cr>", { desc = "Telescope live_grep" })
 	vim.keymap.set("n", "<leader>/", "<cmd>Telescope keymaps<cr>", { desc = "Telescope keymaps" })
 
-	vim.keymap.set("n", "<leader>`", "<cmd>terminal<cr>i", { desc = "Launch terminal" })
+	vim.keymap.set("n", "<leader>`", function()
+		local ok, sshfs = pcall(require, "sshfs.api")
+		if ok and sshfs.has_active() then
+			sshfs.ssh_terminal()
+		else
+			vim.cmd("terminal")
+		end
+	end, { desc = "Open local or SSH terminal" })
 	vim.keymap.set("t", "<leader><Esc>", [[<C-\><C-n>]], { noremap = true, desc = "Unfocus terminal" })
 
 	vim.keymap.set("n", "<Tab>", "<C-W>w", { noremap = true, desc = "Focus next split" })
