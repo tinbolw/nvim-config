@@ -1,5 +1,6 @@
 if not vim.g.vscode then
 	-- OPTIONS
+        vim.opt.mouse = ""
 	vim.opt.splitright = true
 	vim.opt.splitbelow = true
 
